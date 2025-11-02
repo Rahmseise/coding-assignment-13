@@ -18,12 +18,14 @@ const meta: Meta<typeof Card> = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-const sampleImage = 'https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?w=400&h=300&fit=crop';
+const sampleImage =
+  'https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?w=400&h=300&fit=crop';
 
 export const Default: Story = {
   args: {
     title: 'Card Title',
-    content: 'This is the card content. It can contain any text or description you want to display.',
+    content:
+      'This is the card content. It can contain any text or description you want to display.',
     imageSrc: sampleImage,
     imageAlt: 'Sample image',
   },
@@ -42,7 +44,11 @@ export const WithFooter: Story = {
     content: 'This card includes a footer section.',
     imageSrc: sampleImage,
     imageAlt: 'Sample image',
-    footer: <div style={{ textAlign: 'center', color: '#666' }}>Card Footer Content</div>,
+    footer: (
+      <div style={{ textAlign: 'center', color: '#666' }}>
+        Card Footer Content
+      </div>
+    ),
   },
 };
 

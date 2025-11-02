@@ -36,7 +36,15 @@ describe('Table Components', () => {
   });
 
   it('applies disabled styles', () => {
-    render(<Table disabled><tbody><TableRow><TableCell>Disabled</TableCell></TableRow></tbody></Table>);
+    render(
+      <Table disabled>
+        <tbody>
+          <TableRow>
+            <TableCell>Disabled</TableCell>
+          </TableRow>
+        </tbody>
+      </Table>
+    );
     const table = screen.getByRole('table');
     expect(table).toHaveStyle({ opacity: '0.5' });
     expect(table).toHaveStyle({ cursor: 'not-allowed' });

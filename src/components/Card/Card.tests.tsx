@@ -15,7 +15,9 @@ describe('Card Component', () => {
   });
 
   it('should change style when disabled', () => {
-    render(<Card title="Disabled Card" content="Disabled content" disabled={true} />);
+    render(
+      <Card title="Disabled Card" content="Disabled content" disabled={true} />
+    );
     const title = screen.getByTestId('card');
     const card = title.closest('div');
     expect(card).toHaveStyle({ cursor: 'not-allowed' });
@@ -23,7 +25,9 @@ describe('Card Component', () => {
   });
 
   it('should render with an image', () => {
-    render(<Card title="Card with Image" imageSrc="test.jpg" imageAlt="Test image" />);
+    render(
+      <Card title="Card with Image" imageSrc="test.jpg" imageAlt="Test image" />
+    );
     const image = screen.getByAltText('Test image');
     expect(image).toBeInTheDocument();
   });

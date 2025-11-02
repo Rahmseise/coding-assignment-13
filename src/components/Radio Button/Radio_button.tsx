@@ -9,8 +9,8 @@ interface StyledRadioProps {
 const RadioWrapper = styled.label<StyledRadioProps>`
   display: flex;
   align-items: center;
-  cursor: ${props => (props.disabled ? 'not-allowed' : 'pointer')};
-  opacity: ${props => (props.disabled ? 0.5 : 1)};
+  cursor: ${(props) => (props.disabled ? 'not-allowed' : 'pointer')};
+  opacity: ${(props) => (props.disabled ? 0.5 : 1)};
   font-family: Arial, Helvetica, sans-serif;
   gap: 0.5rem;
 `;

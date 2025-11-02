@@ -17,6 +17,13 @@ const StyledTd = styled.td`
   padding: 8px;
 `;
 
-export const TableCell: React.FC<TableCellProps> = ({ children, header = false }) => {
-  return header ? <StyledTh>{children}</StyledTh> : <StyledTd>{children}</StyledTd>;
+export const TableCell: React.FC<TableCellProps> = ({
+  children,
+  header = false,
+}) => {
+  return header ? (
+    <StyledTh>{children}</StyledTh>
+  ) : (
+    <StyledTd>{children}</StyledTd>
+  );
 };

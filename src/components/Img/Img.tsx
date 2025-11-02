@@ -9,17 +9,17 @@ interface StyledImgProps {
 }
 
 const StyledImg = styled.img<StyledImgProps>`
-  width: ${props => props.$width || '100%'};
-  height: ${props => props.$height || 'auto'};
+  width: ${(props) => props.$width || '100%'};
+  height: ${(props) => props.$height || 'auto'};
   object-fit: cover;
   display: block;
-  opacity: ${props => (props.disabled ? 0.5 : 1)};
-  cursor: ${props => (props.disabled ? 'not-allowed' : 'pointer')};
+  opacity: ${(props) => (props.disabled ? 0.5 : 1)};
+  cursor: ${(props) => (props.disabled ? 'not-allowed' : 'pointer')};
   border-radius: 8px;
   transition: transform 0.3s ease;
 
   &:hover {
-    transform: ${props => (props.disabled ? 'none' : 'scale(1.02)')};
+    transform: ${(props) => (props.disabled ? 'none' : 'scale(1.02)')};
   }
 
   @media (max-width: 768px) {

@@ -12,27 +12,29 @@ interface StyledCardProps {
 const StyledCard = styled.div<StyledCardProps>`
   display: flex;
   flex-direction: column;
-  width: ${props => props.$width || '320px'};
-  background-color: ${props => props.$disabled ? '#f5f5f5' : props.$backgroundColor || 'white'};
-  border: 1px solid ${props => props.$disabled ? '#e0e0e0' : '#e8e8e8'};
+  width: ${(props) => props.$width || '320px'};
+  background-color: ${(props) =>
+    props.$disabled ? '#f5f5f5' : props.$backgroundColor || 'white'};
+  border: 1px solid ${(props) => (props.$disabled ? '#e0e0e0' : '#e8e8e8')};
   border-radius: 8px;
   overflow: hidden;
-  cursor: ${props => props.$disabled ? 'not-allowed' : 'pointer'};
-  opacity: ${props => props.$disabled ? 0.6 : 1};
+  cursor: ${(props) => (props.$disabled ? 'not-allowed' : 'pointer')};
+  opacity: ${(props) => (props.$disabled ? 0.6 : 1)};
   transition: all 0.3s ease;
-  box-shadow: ${props => {
+  box-shadow: ${(props) => {
     if (props.$disabled) return 'none';
     if (props.$shadow) return '0 4px 6px rgba(0, 0, 0, 0.1)';
     return '0 2px 4px rgba(0, 0, 0, 0.05)';
   }};
 
   &:hover {
-    box-shadow: ${props => props.$disabled ? 'none' : '0 8px 16px rgba(0, 0, 0, 0.15)'};
-    transform: ${props => props.$disabled ? 'none' : 'translateY(-2px)'};
+    box-shadow: ${(props) =>
+      props.$disabled ? 'none' : '0 8px 16px rgba(0, 0, 0, 0.15)'};
+    transform: ${(props) => (props.$disabled ? 'none' : 'translateY(-2px)')};
   }
 
   @media (max-width: 768px) {
-    width: ${props => props.$width === '320px' ? '100%' : props.$width};
+    width: ${(props) => (props.$width === '320px' ? '100%' : props.$width)};
     max-width: 100%;
   }
 `;
@@ -66,7 +68,7 @@ const CardTitle = styled.h3<CardTitleProps>`
   font-size: 20px;
   font-weight: 700;
   margin: 0 0 12px 0;
-  color: ${props => props.$disabled ? '#999999' : '#333333'};
+  color: ${(props) => (props.$disabled ? '#999999' : '#333333')};
   line-height: 1.3;
 
   @media (max-width: 768px) {
@@ -84,7 +86,7 @@ const CardContent = styled.p<CardContentProps>`
   font-size: 14px;
   line-height: 1.6;
   margin: 0;
-  color: ${props => props.$disabled ? '#999999' : '#666666'};
+  color: ${(props) => (props.$disabled ? '#999999' : '#666666')};
 
   @media (max-width: 768px) {
     font-size: 13px;
@@ -97,8 +99,8 @@ interface CardFooterProps {
 
 const CardFooter = styled.div<CardFooterProps>`
   padding: 16px 20px;
-  border-top: 1px solid ${props => props.$disabled ? '#e0e0e0' : '#f0f0f0'};
-  background-color: ${props => props.$disabled ? '#fafafa' : '#f8f9fa'};
+  border-top: 1px solid ${(props) => (props.$disabled ? '#e0e0e0' : '#f0f0f0')};
+  background-color: ${(props) => (props.$disabled ? '#fafafa' : '#f8f9fa')};
 
   @media (max-width: 768px) {
     padding: 12px 16px;

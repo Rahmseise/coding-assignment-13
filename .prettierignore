@@ -1,0 +1,10 @@
+node_modules
+dist
+build
+coverage
+.storybook-static
+storybook-static
+*.md
+package-lock.json
+.husky
+.github

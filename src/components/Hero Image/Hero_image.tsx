@@ -10,10 +10,10 @@ interface StyledHeroProps {
 const HeroWrapper = styled.div<StyledHeroProps>`
   position: relative;
   width: 100%;
-  height: ${props => props.$height || '400px'};
+  height: ${(props) => props.$height || '400px'};
   overflow: hidden;
-  opacity: ${props => (props.disabled ? 0.5 : 1)};
-  cursor: ${props => (props.disabled ? 'not-allowed' : 'default')};
+  opacity: ${(props) => (props.disabled ? 0.5 : 1)};
+  cursor: ${(props) => (props.disabled ? 'not-allowed' : 'default')};
 `;
 
 const HeroImageStyled = styled.img`
@@ -29,7 +29,7 @@ const Overlay = styled.div`
   text-align: center;
   transform: translate(-50%, -50%);
   color: white;
-  text-shadow: 0px 2px 6px rgba(0,0,0,0.6);
+  text-shadow: 0px 2px 6px rgba(0, 0, 0, 0.6);
 `;
 
 const Heading = styled.h1`
