@@ -1,4 +1,3 @@
-import React from 'react';
 import styled from 'styled-components';
 import type { CardProps } from './Card.types';
 
@@ -13,8 +12,7 @@ const StyledCard = styled.div<StyledCardProps>`
   display: flex;
   flex-direction: column;
   width: ${(props) => props.$width || '320px'};
-  background-color: ${(props) =>
-    props.$disabled ? '#f5f5f5' : props.$backgroundColor || 'white'};
+  background-color: ${(props) => (props.$disabled ? '#f5f5f5' : props.$backgroundColor || 'white')};
   border: 1px solid ${(props) => (props.$disabled ? '#e0e0e0' : '#e8e8e8')};
   border-radius: 8px;
   overflow: hidden;
@@ -28,8 +26,7 @@ const StyledCard = styled.div<StyledCardProps>`
   }};
 
   &:hover {
-    box-shadow: ${(props) =>
-      props.$disabled ? 'none' : '0 8px 16px rgba(0, 0, 0, 0.15)'};
+    box-shadow: ${(props) => (props.$disabled ? 'none' : '0 8px 16px rgba(0, 0, 0, 0.15)')};
     transform: ${(props) => (props.$disabled ? 'none' : 'translateY(-2px)')};
   }
 

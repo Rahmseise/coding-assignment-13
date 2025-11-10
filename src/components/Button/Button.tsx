@@ -1,4 +1,3 @@
-import React from 'react';
 import styled from 'styled-components';
 import type { ButtonProps } from './Button.types';
 
@@ -64,17 +63,9 @@ const StyledButton = styled.button<StyledButtonProps>`
 
   @media (max-width: 768px) {
     font-size: ${(props) =>
-      props.$size === 'large'
-        ? '14px'
-        : props.$size === 'medium'
-          ? '12px'
-          : '10px'};
+      props.$size === 'large' ? '14px' : props.$size === 'medium' ? '12px' : '10px'};
     padding: ${(props) =>
-      props.$size === 'large'
-        ? '10px 20px'
-        : props.$size === 'medium'
-          ? '9px 16px'
-          : '8px 12px'};
+      props.$size === 'large' ? '10px 20px' : props.$size === 'medium' ? '9px 16px' : '8px 12px'};
   }
 `;
 
