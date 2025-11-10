@@ -33,10 +33,7 @@ const StyledText = styled.p<StyledTextProps>`
   `}
 `;
 
-export const Text: React.FC<TextProps> = ({
-  size = 'medium',
-  disabled = false,
-}) => {
+export const Text: React.FC<TextProps> = ({ size = 'medium', disabled = false }) => {
   return (
     <StyledText $size={size} disabled={disabled}>
       something funny

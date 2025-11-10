@@ -44,11 +44,7 @@ export const WithFooter: Story = {
     content: 'This card includes a footer section.',
     imageSrc: sampleImage,
     imageAlt: 'Sample image',
-    footer: (
-      <div style={{ textAlign: 'center', color: '#666' }}>
-        Card Footer Content
-      </div>
-    ),
+    footer: <div style={{ textAlign: 'center', color: '#666' }}>Card Footer Content</div>,
   },
 };
 

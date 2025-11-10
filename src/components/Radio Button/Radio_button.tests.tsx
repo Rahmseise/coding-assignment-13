@@ -19,14 +19,7 @@ describe('RadioButton Component', () => {
 
   it('triggers onChange when clicked', () => {
     const handleChange = vi.fn();
-    render(
-      <RadioButton
-        name="test"
-        value="val3"
-        label="Clickable"
-        onChange={handleChange}
-      />
-    );
+    render(<RadioButton name="test" value="val3" label="Clickable" onChange={handleChange} />);
     const radio = screen.getByRole('radio');
     fireEvent.click(radio);
     expect(handleChange).toHaveBeenCalledWith('val3');

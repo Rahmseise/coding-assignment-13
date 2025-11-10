@@ -26,7 +26,7 @@ describe('Table Components', () => {
             <TableCell>Footer</TableCell>
           </TableRow>
         </TableFooter>
-      </Table>
+      </Table>,
     );
 
     expect(screen.getByRole('table')).toBeVisible();
@@ -43,7 +43,7 @@ describe('Table Components', () => {
             <TableCell>Disabled</TableCell>
           </TableRow>
         </tbody>
-      </Table>
+      </Table>,
     );
     const table = screen.getByRole('table');
     expect(table).toHaveStyle({ opacity: '0.5' });

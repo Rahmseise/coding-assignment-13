@@ -24,8 +24,7 @@ const StyledSelect = styled.select<StyledSelectProps>`
   font-size: 14px;
   border: 1px solid ${(props) => (props.disabled ? '#cccccc' : '#ddd')};
   border-radius: 4px;
-  background-color: ${(props) =>
-    props.disabled ? '#f5f5f5' : props.$backgroundColor || 'white'};
+  background-color: ${(props) => (props.disabled ? '#f5f5f5' : props.$backgroundColor || 'white')};
   color: ${(props) => (props.disabled ? '#999999' : '#333333')};
   cursor: ${(props) => (props.disabled ? 'not-allowed' : 'pointer')};
   opacity: ${(props) => (props.disabled ? 0.5 : 1)};
@@ -46,8 +45,7 @@ const StyledSelect = styled.select<StyledSelectProps>`
   &:focus {
     outline: none;
     border-color: ${(props) => (props.disabled ? '#cccccc' : '#1ea7fd')};
-    box-shadow: ${(props) =>
-      props.disabled ? 'none' : '0 0 0 3px rgba(30, 167, 253, 0.1)'};
+    box-shadow: ${(props) => (props.disabled ? 'none' : '0 0 0 3px rgba(30, 167, 253, 0.1)')};
   }
 
   @media (max-width: 768px) {

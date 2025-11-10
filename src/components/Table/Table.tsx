@@ -19,11 +19,7 @@ const StyledTable = styled.table<StyledTableProps>`
   }
 `;
 
-export const Table: React.FC<TableProps> = ({
-  children,
-  disabled = false,
-  width,
-}) => {
+export const Table: React.FC<TableProps> = ({ children, disabled = false, width }) => {
   return (
     <StyledTable $width={width} disabled={disabled}>
       {children}
